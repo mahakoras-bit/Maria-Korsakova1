@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap');
+body{margin:0;font:17px/1.6 Rubik,sans-serif;background:#f3f6fb;color:#182342}
+nav{background:#213a8f;padding:10px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+nav a{color:#fff;text-decoration:none;padding:6px 14px;border-radius:6px}
+nav a.on{background:#ffd34e;color:#182342}
+main{max-width:760px;margin:auto;padding:24px 18px}
+h1{line-height:1.2;font-size:clamp(26px,6vw,40px)}h2{margin-top:32px;font-size:22px}
+svg,img{max-width:100%;height:auto}
+.shot{border:2px dashed #8a97bd;padding:12px;text-align:center;margin:12px 0}
+footer{text-align:center;padding:20px;border-top:4px solid #ffd34e}
+.shot{border:1px solid #d8deec;border-radius:14px;background:#fff;padding:14px;margin:18px 0;box-shadow:0 5px 18px rgba(24,35,66,.06)}.shot img{display:block;width:100%;border-radius:8px}.shot figcaption{font-size:14px;color:#65708b;margin-top:9px;text-align:center}figure{margin-left:0;margin-right:0}
